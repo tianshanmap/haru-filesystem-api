@@ -1,0 +1,20 @@
+[project]
+name = "filesystem-explorer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aniso8601==10.0.1",
+    "blinker==1.9.0",
+    "click==8.3.1",
+    "flask==3.1.2",
+    "flask-restful==0.3.10",
+    "itsdangerous==2.2.0",
+    "jinja2==3.1.6",
+    "markupsafe==3.0.3",
+    "pytz==2025.2",
+    "six==1.17.0",
+    "waitress==3.0.2",
+    "werkzeug==3.1.4",
+]
