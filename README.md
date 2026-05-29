@@ -19,3 +19,7 @@ uv add flask
 ```
 uv add -r requirements.txt
 ```
+## Run a python script
+```
+uv run main.py
+```
